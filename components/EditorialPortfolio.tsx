@@ -330,7 +330,7 @@ export default function EditorialPortfolio() {
 			<main id="top" className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-0">
 				<section id="about" className="hero-section py-6 sm:py-8">
 					<div className="hero-banner grid gap-5 lg:grid-cols-[minmax(0,1fr)_18.75rem]">
-						<div className="hero-copy-card rounded-3xl border border-border-warm bg-white px-7 py-10 sm:px-12 sm:py-14 lg:px-16 lg:py-16">
+						<div className="hero-copy-card rounded-3xl border border-border-warm bg-white px-7 py-10 sm:px-12 sm:py-14 lg:px-16 lg:py-16 dark:border-dark-border dark:bg-dark-surface">
 							<div className="availability-pill mb-7 inline-flex items-center gap-3 text-sm text-ink-muted dark:text-slate-400">
 								<span className="availability-dot h-2.5 w-2.5 rounded-full bg-lime-500" />Open to Senior Frontend &amp; Design Engineer roles
 							</div>
@@ -369,7 +369,7 @@ export default function EditorialPortfolio() {
 							['40%', 'Fewer Redundant API Calls'],
 							['20–40%', 'Bundle Reduction'],
 						].map(([value, label], index) => (
-							<div key={label} className="stats-item rounded-3xl border border-border-warm bg-white p-5 sm:p-6">
+							<div key={label} className="stats-item rounded-3xl border border-border-warm bg-white p-5 sm:p-6 dark:border-dark-border dark:bg-dark-surface">
 								<div className={`font-mono font-semibold tracking-tight text-ink dark:text-white ${index === 1 ? 'text-xl sm:text-2xl text-accent dark:text-accent-dark' : 'text-2xl sm:text-3xl'}`}>{value}</div>
 								<div className="mt-1 text-xs text-ink-muted sm:text-sm dark:text-slate-400">{label}</div>
 							</div>
